@@ -14,7 +14,7 @@ testing, report mes and ideas.
 ### Development tools used:
 
 - [Figma](https://www.figma.com/design/SXIqJJ6DPyuZ8sZg9wyphr?node-id=0-1): Development of images and general design.
-- [Google Gemini](https://gemini.google.com): Development of code (see more details about AI usage [here](https://CharleyThomas.github.io/AI-usage/alttp-3DS)
+- [Google Gemini](https://gemini.google.com): Development of code (see more details about AI usage [here](https://CharleyThomas.github.io/AI-usage/alttp-3DS))
 
 ### References:
 
