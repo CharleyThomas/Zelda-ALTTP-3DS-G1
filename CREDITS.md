@@ -5,7 +5,22 @@ and adds to the work of [EstebanPdN](https://gitHub.com/EstebanPdN) who built up
 mod creators and the GitHub community. Thank you for sharing code, artwork,
 testing, report mes and ideas.
 
-## - The rest of these credits were created by EstebanPdN -
+## Credits by CharleyThomas:
+
+### People
+
+- [EstebanPdN](https://gitHub.com/EstebanPdN): who created the original repository.
+
+### Development tools used:
+
+- [Figma](https://www.figma.com/design/SXIqJJ6DPyuZ8sZg9wyphr?node-id=0-1): Development of images and general design.
+- [Google Gemini](https://gemini.google.com): Development of code (see more details about AI usage [here](https://CharleyThomas.github.io/AI-usage/alttp-3DS)
+
+### References:
+
+- [Youtube](https://youtube.com/playlist?list=PLRsqoiv4JWVk&si=B9ISECyd4gwkiCUs)
+
+## The following credits were created by EstebanPDN for the original version of this repository:
 
 ### Engine and platform foundations
 
@@ -21,7 +36,7 @@ testing, report mes and ideas.
 - Nintendo and the original A Link to the Past development team: the original
   game. Game content and trademarks remain the property of their rights holders.
 
-## Port contributions and pull requests
+### Port contributions and pull requests
 
 - [@999sian](https://github.com/999sian): Old 3DS optimization work.
 - [@arth78](https://github.com/arth78): WIDE contributions and draw-height cleanup
@@ -44,7 +59,7 @@ here acknowledges the contribution; it does not mean every proposal is shipped:
 | [@djaysan](https://github.com/djaysan) | Stereoscopic terrain depth, ALBW-style UI and GUIDE-tab proposal ([PR #52](https://github.com/EstebanPdN/zelda-alttp-3ds/pull/52)). |
 | [@bheppe](https://github.com/bheppe) | Stereoscopic layered-parallax proposal and Old 3DS testing ([PR #53](https://github.com/EstebanPdN/zelda-alttp-3ds/pull/53)). |
 
-## Community pack and original mod authors
+### Community pack and original mod authors
 
 Special thanks to [@Snipy44300](https://github.com/Snipy44300) for sharing the
 French Canadian/community patch series, mod tools, translations and community
@@ -88,7 +103,7 @@ Conn and wiiqwertyuiop through Refined; and Super Zed and the Zelda3 Compendium
 through Native Fixes. The Winter Lion readme credits @duckmansdrawings for its
 promotional artwork.
 
-### Character skins included in version 4.0
+#### Character skins included in version 4.0
 
 These are the authors recorded in the source ZSPR metadata and the converted
 packages' `mod.ini`/provenance records. These six skin conversions have separate
@@ -107,7 +122,7 @@ Thanks to the [snesrev sprite catalog](https://snesrev.github.io/sprites-gfx/)
 and the original artists. Conversion and credit preservation do not replace
 the original authors' licenses or permissions.
 
-## Translations
+### Translations
 
 | Translation | Credited authors |
 | --- | --- |
@@ -145,7 +160,7 @@ the GitHub contributors who requested, tested and discussed these languages.
   [Triforce vector geometry](https://commons.wikimedia.org/wiki/File:Triforce.svg)
   used as a reference for the port's native triangle raster.
 
-## GitHub reports, testing and suggestions
+### GitHub reports, testing and suggestions
 
 Thank you to everyone below for opening issues. These acknowledgements include
 bug reports, feature requests, questions and presentation feedback; they do not
