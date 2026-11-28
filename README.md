@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Return to Hyrule. Keep the map close.</strong><br>
-  A Link to the Past, adapted for two Nintendo 3DS screens.
+  A Link to the Past, adapted for two Nintendo 3DS screens with updated graphics.
 </p>
 
 <p align="center">
