@@ -1,11 +1,13 @@
 # Credits and acknowledgements
 
-This repository is maintained by [*CharleyThomas*](https://github.com/CharleyThomas)
+This repository is maintained by [**CharleyThomas**](https://github.com/CharleyThomas)
 and adds to the work of [EstebanPdN](https://gitHub.com/EstebanPdN) who built upon works by engine developers, port authors, artists, translators,
 mod creators and the GitHub community. Thank you for sharing code, artwork,
 testing, report mes and ideas.
 
-## Engine and platform foundations
+## - The rest of these credits were created by EstebanPdN -
+
+### Engine and platform foundations
 
 - [snesrev/zelda3](https://github.com/snesrev/zelda3), snesrev, elzo_d and its
   contributors: the reverse-engineered Zelda3 engine and extraction tools.
