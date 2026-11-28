@@ -1,5 +1,23 @@
-*(This text was entirely written by me)*
-# How I develop these projects
+# AI Development
+
+## What AI tools I use:
+
+- [Google Gemini](Https://Gemini.google.com)
+
+## What I use AI for:
+
+- I use Google Gemini to generate code because I am a young developer who is currently learning to code so I am temporarily using AI as a workaround.
+
+## What I don't use AI for:
+
+- I never use AI to generate images because it generally ends up horribly.
+- I check for bugs and errors.
+- I try to make things look just like how 8 want it to.
+
+## You can find out more at https://CharleyThomas.github.io/AI-usage/alttp-3DS
+
+*(The following text was entirely written by EstebanPdN, however it does mainly still apply)*
+## How I develop these projects
 
 So, I use Codex and Claude a lot during development.
 They help me with all my research, debugging, tests and documentation.
@@ -7,7 +25,7 @@ They do write and modify a big chunk of the code.
 
 So here I want to explain how I use it, what I do myself, etc. For those who are interested.
 
-## Research and planning
+### Research and planning
 
 Before I start a project, I research its code, every existing work, and technical stuff.
 I use Codex and Claude Code to help investigate all this.
@@ -17,7 +35,7 @@ All this helps me decide whether the project is doable and what problems I will 
 
 Then I create a roadmap, I decide the goals, the approach and order of the work, etc.
 
-## Why I use Codex and Claude Code
+### Why I use Codex and Claude Code
 
 I am a young developer, and I work on these projects on my own.
 I have studied computer science for four years +.
@@ -46,7 +64,7 @@ Without this, I would just not have enough time, so I would not even start any o
 These projects are a way for me to learn and to allow me to 
 bring back games I want to play in a new way.
 
-## The work I do myself
+### The work I do myself
 
 Of course, I make the final decisions about the project lol.
 I check the bugs and problems, tests stuff, etc.
@@ -63,7 +81,7 @@ I am pretty perfectionist, especially with visual details.
 I care about the UI, things like spacing, colors, and how everything fits.
 I want the result to feel consistent and look good, almost like an official product.
 
-## Code organization and documentation
+### Code organization and documentation
 
 I have a set of rules to organize the code, documents, and my Gits.
 I use these rules to guide Codex and Claude Code.
@@ -72,7 +90,7 @@ I have them in [Code Atlas](https://code-atlas.estebanpdn.chatgpt.site/).
 Check it out, it has material from a bunch of free coding books and my own 
 investigation of tools and more stuff I use to document, and improve my projects.
 
-## What I think about AI and quality
+### What I think about AI and quality
 
 Of course I don't consider my ports "AI slop."
 
@@ -90,7 +108,7 @@ I also want to keep fixing and improving it after release.
 These projects matter to me.
 I use them to learn, and I care about the result.
 
-## Disclamer
+### Disclamer
 
 You are more than welcome to disagree with me and my use of AI.
 You can also call this method "vibe coding", "slop", or whatever you want.
