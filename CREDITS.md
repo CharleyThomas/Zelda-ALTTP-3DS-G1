@@ -1,9 +1,9 @@
 # Credits and acknowledgements
 
-A Link to the Past 3DS is maintained by [EstebanPdN](https://github.com/EstebanPdN)
-and builds on the work of engine developers, port authors, artists, translators,
+This repository is maintained by [*CharleyThomas*](https://github.com/CharleyThomas)
+and adds to the work of [EstebanPdN](https://gitHub.com/EstebanPdN) who built upon works by engine developers, port authors, artists, translators,
 mod creators and the GitHub community. Thank you for sharing code, artwork,
-testing, reports and ideas.
+testing, report mes and ideas.
 
 ## Engine and platform foundations
 
